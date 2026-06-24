@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>883</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>757</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow{
+    background:qlineargradient(
+        x1:0,y1:0,
+        x2:1,y2:1,
+        stop:0 #EEF7FF,
+        stop:1 #D9ECFF);
+}
+
+QLabel{
+    color:#12355B;
+    font-size:11pt;
+    font-weight:bold;
+}
+
+QLineEdit{
+    background:white;
+    border:2px solid #5DADE2;
+    border-radius:8px;
+    padding:6px;
+    font-size:10pt;
+}
+
+QLineEdit:focus{
+    border:2px solid #1E90FF;
+}
+
+QTableWidget{
+    background:white;
+    alternate-background-color:#F5F9FC;
+    gridline-color:#D6EAF8;
+    border:1px solid #AED6F1;
+    font-size:10pt;
+}
+
+QHeaderView::section{
+    background:#1976D2;
+    color:white;
+    font-weight:bold;
+    padding:8px;
+    border:none;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="addStudentButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>270</y>
+      <width>91</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#2ECC71;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    padding:8px;
+}
+
+QPushButton:hover{
+    background:#27AE60;
+}</string>
+    </property>
+    <property name="text">
+     <string> Add Student </string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="studentIdEdit">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>90</y>
+      <width>130</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_1">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>90</y>
+      <width>91</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Student ID  :</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="studentNameEdit">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>130</y>
+      <width>130</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="departmentEdit">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>170</y>
+      <width>130</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>130</y>
+      <width>111</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Student Name :</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>170</y>
+      <width>101</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Department :</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="studentTable">
+    <property name="geometry">
+     <rect>
+      <x>60</x>
+      <y>310</y>
+      <width>611</width>
+      <height>291</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTableWidget
+{
+    background-color: white;
+    alternate-background-color: #F4F9FF;
+    border: 2px solid #4A90E2;
+    border-radius: 8px;
+    gridline-color: #D6EAF8;
+    font-size: 10pt;
+    color: #2C3E50;
+    selection-background-color: #AED6F1;
+    selection-color: black;
+}
+
+QTableWidget::item
+{
+    padding: 6px;
+}
+
+QTableWidget::item:selected
+{
+    background-color: #5DADE2;
+    color: white;
+}
+
+QHeaderView::section
+{
+    background-color: #1976D2;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QTableCornerButton::section
+{
+    background-color: #1976D2;
+    border: none;
+}
+
+QScrollBar:vertical
+{
+    background: #ECF0F1;
+    width: 12px;
+    margin: 0px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical
+{
+    background: #3498DB;
+    min-height: 30px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical:hover
+{
+    background: #1E88E5;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical
+{
+    height: 0px;
+}
+
+QScrollBar:horizontal
+{
+    background: #ECF0F1;
+    height: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal
+{
+    background: #3498DB;
+    min-width: 30px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal:hover
+{
+    background: #1E88E5;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal
+{
+    width: 0px;
+}</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="deleteStudentButton">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>270</y>
+      <width>171</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#E74C3C;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    padding:8px;
+}
+
+QPushButton:hover{
+    background:#C0392B;
+}</string>
+    </property>
+    <property name="text">
+     <string>Delete Selected Student</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="updateStudentButton">
+    <property name="geometry">
+     <rect>
+      <x>210</x>
+      <y>270</y>
+      <width>111</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#F39C12;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    padding:8px;
+}
+
+QPushButton:hover{
+    background:#D68910;
+}</string>
+    </property>
+    <property name="text">
+     <string> Update Student</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="clearButton">
+    <property name="geometry">
+     <rect>
+      <x>530</x>
+      <y>270</y>
+      <width>101</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#7F8C8D;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    padding:8px;
+}
+
+QPushButton:hover{
+    background:#616A6B;
+}</string>
+    </property>
+    <property name="text">
+     <string>Clear Student</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>210</y>
+      <width>71</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Search :</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="searchEdit">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>210</y>
+      <width>130</width>
+      <height>35</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>20</y>
+      <width>551</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:18pt;&quot;&gt;🎓 SMART STUDENT MANAGEMENT SYSTEM&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="searchButton">
+    <property name="geometry">
+     <rect>
+      <x>390</x>
+      <y>210</y>
+      <width>111</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#3498DB;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    padding:8px;
+}
+
+QPushButton:hover{
+    background:#2874A6;
+}</string>
+    </property>
+    <property name="text">
+     <string>Search Student</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="logoutButton">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>630</y>
+      <width>75</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>0</width>
+      <height>35</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton#logoutButton
+{
+    background-color: #8E44AD;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+QPushButton#logoutButton:hover
+{
+    background-color: #6C3483;
+}</string>
+    </property>
+    <property name="text">
+     <string>Logout</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
